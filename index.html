@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css">
+    <title>my-project</title>
+  </head>
+  <body class="bg-amber-300">
+        <header class="text-center mt-0 p-4">
+        <h1 class="font-extrabold text-4xl font-serif">Save The BookMarks</h1>
+    </header>
+    <main class="flex flex-col items-center justify-center w-full">
+        <div class="flex flex-col w-96">
+            <label for="title">Title:</label>
+            <input type="text" id="title" placeholder="Enter the Tittle " class="rounded p-1.5 bg-white">
+            <label for="url">URL:</label>
+            <input type="text" id="url" placeholder="Enter the URL " class="rounded p-1.5 bg-white">
+            <button id="bt" class="text-white rounded bg-black mt-3.5 cursor-pointer">ADD TO BOOKMARKS</button>
+        </div>
+        <div class="relative flex flex-col justify-center items-center border-4 border-solid border-black rounded-2xl h-[50vh] w-[60%] mt-7">
+            <h2 class="sticky top-0 text-gray-900 text-xl font-bold">
+                Bookmarks
+            </h2>
+            <center>
+                <div id="emptyMsg">
+                    <p>No Bookmarks!</p>
+                </div>
+            </center>
+            <div id="book" class="flex flex-col pt-0 gap-1 h-full w-full overflow-y-auto">
+            </div>
+        </div>
+    </main>
+    <footer class="text-center mt-10">
+        <p class="font-thin">Developed by Thaha</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
